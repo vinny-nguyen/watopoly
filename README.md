@@ -139,6 +139,7 @@ Loading validates saved data to reject invalid:
 | `bankrupt` | Declare bankruptcy while resolving a debt |
 | `pay` | Leave DC Tims Line by paying |
 | `cup` | Leave DC Tims Line using a Tims cup |
+<img width="527" height="132" alt="image" src="https://github.com/user-attachments/assets/893a1928-050d-4d0f-9362-41a49013d601" />
 
 ## Command-Line Options
 
@@ -192,7 +193,6 @@ Polymorphic square types allow the game to identify and handle property and non-
 7. Three consecutive doubles send a player to DC Tims Line.
 8. Bankruptcy removes a player from the game.
 9. The final remaining active player wins.
-<img width="527" height="132" alt="image" src="https://github.com/user-attachments/assets/893a1928-050d-4d0f-9362-41a49013d601" />
 
 ## Project Information
 
