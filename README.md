@@ -1,4 +1,4 @@
-# Watopoly: CS246 Final Project
+# CS246 Final Project: Watopoly
 
 **Watopoly** is a multiplayer Monopoly-style board game inspired by the University of Waterloo. It recreates the structure of classic Monopoly using Waterloo locations, academic buildings, residences, gyms, and university-specific events.
 
