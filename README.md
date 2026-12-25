@@ -8,7 +8,7 @@ Built in C++20 as a University of Waterloo CS246 course project.
 
 ## Source Availability
 
-The source code is not publicly available due to University of Waterloo academic policies. It can be provided for code review upon request.
+The source code is not publicly available due to University of Waterloo academic policies. Though I'd be more than willing to provide the source code upon request.
 
 ## Overview
 
