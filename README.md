@@ -15,6 +15,7 @@ The source code is not publicly available due to University of Waterloo academic
 Watopoly supports 2–6 players across a 40-square board. Players move around the board using dice, purchase properties, collect rent, manage assets, trade with opponents, and compete until only one player remains solvent.
 
 The objective is to be the final active player while managing cash, property ownership, improvements, mortgages, and bankruptcy.
+<img width="654" height="915" alt="image" src="https://github.com/user-attachments/assets/9c22b8c1-b4e4-4f95-bbaa-e4fd572d7de1" />
 
 ## Features
 
@@ -191,6 +192,7 @@ Polymorphic square types allow the game to identify and handle property and non-
 7. Three consecutive doubles send a player to DC Tims Line.
 8. Bankruptcy removes a player from the game.
 9. The final remaining active player wins.
+<img width="527" height="132" alt="image" src="https://github.com/user-attachments/assets/893a1928-050d-4d0f-9362-41a49013d601" />
 
 ## Project Information
 
